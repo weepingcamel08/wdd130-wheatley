@@ -23,7 +23,7 @@ header {
 
 h1 {
     font-family: "Lora", serif;
-    font-size: 7.3rem;
+    font-size: clamp(2.5rem, 14vw, 7.3rem);
     line-height: 1;
     margin: 20px 0 0;
 }
