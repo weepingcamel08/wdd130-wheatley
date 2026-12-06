@@ -190,15 +190,13 @@ main.wide {
 }
 
 #in-person-flexbox {
-    display:flex;
+    display: flex;
     flex-wrap: wrap;
+    flex-direction: column;
     gap: 16px;
     justify-content: space-between;
 }
 
-#in-person-flexbox .idea {
-    flex: 1 1 calc(50% - 8px);
-}
 
 @media (max-width: 700px) {
     .idea {
