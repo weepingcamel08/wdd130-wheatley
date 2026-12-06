@@ -148,3 +148,53 @@ footer {
     color: #E8D9B9;
     border-top: 2.75px solid #D69B48;
 }
+
+/* In-person page */
+main.wide {
+    max-width: 1000px;
+}
+
+.idea {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.idea img {
+    margin: 0;
+}
+
+.idea:nth-of-type(even) img {
+    order: 2;
+}
+
+.idea h3 {
+    margin: 0 0 15px;
+    color: #526B4D;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 1.8rem;
+}
+
+.idea p {
+    margin: 0;
+}
+
+.return {
+    text-align: center;
+}
+
+.return a {
+    color: #526B4D;
+}
+
+@media (max-width: 700px) {
+    .idea {
+        grid-template-columns: 1fr;
+    }
+
+    .idea:nth-of-type(even) img {
+        order: 0;
+    }
+}
