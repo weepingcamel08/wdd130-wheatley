@@ -192,9 +192,25 @@ main.wide {
 #in-person-flexbox {
     display: flex;
     flex-wrap: wrap;
-    flex-direction: column;
+    flex-direction: row;
     gap: 16px;
     justify-content: space-between;
+}
+
+#in-person-flexbox .idea {
+    width: calc(50% - 8px);
+    display: flex;
+    flex-direction: column;
+}
+
+#in-person-flexbox .idea img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+#in-person-flexbox .idea .idea-text {
+    padding: 12px;
 }
 
 
@@ -205,6 +221,10 @@ main.wide {
 
     .idea:nth-of-type(even) img {
         order: 0;
+    }
+
+    #in-person-flexbox .idea {
+        width: 100%;
     }
 }
 
